@@ -1,0 +1,31 @@
+<svg width="105" height="110" viewBox="0 0 105 110" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-7.43408" y="-12" width="118.885" height="118.885"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(6px);clip-path:url(#bgblur_0_50_372_clip_path);height:100%;width:100%"></div></foreignObject><g data-figma-bg-blur-radius="12">
+<rect x="21.1987" width="80" height="80" rx="40" transform="rotate(12 21.1987 0)" fill="white" fill-opacity="0.3"/>
+<rect x="21.5838" y="0.59303" width="79" height="79" rx="39.5" transform="rotate(12 21.5838 0.59303)" stroke="white" stroke-opacity="0.5"/>
+<g filter="url(#filter1_dd_50_372)">
+<rect x="21.1987" width="80" height="80" rx="40" transform="rotate(12 21.1987 0)" fill="white" fill-opacity="0.01" shape-rendering="crispEdges"/>
+</g>
+<path d="M38.7747 59.1979L39.3984 56.2635L46.7345 57.8228L47.3583 54.8884V54.8884C45.3286 54.4569 43.7506 53.3739 42.6241 51.6393C41.4976 49.9047 41.1501 48.0226 41.5815 45.9929C41.8986 44.5012 42.5967 43.2311 43.6757 42.1826C44.7548 41.134 46.0511 40.4766 47.5645 40.2105C47.9369 39.4206 48.5138 38.8404 49.2955 38.4698C50.0771 38.0992 50.8959 38.0049 51.7517 38.1868V38.1868L51.4282 35.7411L52.9312 35.5239L52.6983 34.0942L55.7044 33.6597L55.8483 35.1471L57.3513 34.9299L59.0471 46.7917L57.5441 47.0089L57.7614 48.5119L54.7553 48.9464L54.6114 47.459L53.1084 47.6763L52.7427 45.0682C52.3031 45.3326 51.8267 45.4997 51.3135 45.5695C50.8002 45.6394 50.3043 45.5978 49.8256 45.445C49.298 45.2817 48.8318 45.0101 48.4269 44.6301C48.0221 44.2502 47.6927 43.8159 47.4387 43.3274C46.6953 43.5784 46.0639 43.9937 45.5445 44.5733C45.0251 45.153 44.6823 45.8341 44.516 46.6166C44.2561 47.8393 44.4631 48.9696 45.1371 50.0074C45.811 51.0452 46.7593 51.694 47.982 51.9539L59.7198 54.4489L59.0961 57.3833L51.76 55.824L51.1362 58.7584L59.9395 60.6296L59.3158 63.5641L38.7747 59.1979V59.1979M55.0371 45.0959L56.4667 44.863L55.4382 37.4369L53.9352 37.6542L55.0371 45.0959V45.0959M50.5868 43.3065C51.0026 43.3949 51.3809 43.3283 51.7219 43.1069C52.0629 42.8855 52.2776 42.5669 52.3659 42.1512C52.4543 41.7355 52.3878 41.3571 52.1663 41.0161C51.9449 40.6751 51.6263 40.4604 51.2106 40.3721C50.7949 40.2837 50.4165 40.3503 50.0755 40.5717C49.7345 40.7931 49.5198 41.1117 49.4315 41.5274C49.3431 41.9431 49.4097 42.3215 49.6311 42.6625C49.8525 43.0035 50.1711 43.2182 50.5868 43.3065V43.3065M55.0371 45.0959V45.0959V45.0959V45.0959V45.0959V45.0959M50.8987 41.8393V41.8393V41.8393V41.8393V41.8393V41.8393V41.8393V41.8393V41.8393V41.8393M50.8987 41.8393V41.8393V41.8393V41.8393V41.8393V41.8393V41.8393V41.8393V41.8393V41.8393" fill="#008444"/>
+</g>
+<defs>
+<clipPath id="bgblur_0_50_372_clip_path" transform="translate(7.43408 12)"><rect x="21.1987" width="80" height="80" rx="40" transform="rotate(12 21.1987 0)"/>
+</clipPath><filter id="filter1_dd_50_372" x="0" y="5.43417" width="104.017" height="104.016" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="4" operator="erode" in="SourceAlpha" result="effect1_dropShadow_50_372"/>
+<feOffset dy="4"/>
+<feGaussianBlur stdDeviation="3"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1 0"/>
+<feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_50_372"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feMorphology radius="3" operator="erode" in="SourceAlpha" result="effect2_dropShadow_50_372"/>
+<feOffset dy="10"/>
+<feGaussianBlur stdDeviation="7.5"/>
+<feComposite in2="hardAlpha" operator="out"/>
+<feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.1 0"/>
+<feBlend mode="normal" in2="effect1_dropShadow_50_372" result="effect2_dropShadow_50_372"/>
+<feBlend mode="normal" in="SourceGraphic" in2="effect2_dropShadow_50_372" result="shape"/>
+</filter>
+</defs>
+</svg>
